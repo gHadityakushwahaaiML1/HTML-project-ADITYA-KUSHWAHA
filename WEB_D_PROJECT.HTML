@@ -4,71 +4,170 @@
     <link rel="stylesheet" href="WEB_D_PROJECT.css" />
   </head>
   <body>
-    <nav class="navbar">
-      <div class="logo">ShopEase</div>
+    <header>
+      <div class="logo">Titan Fittness</div>
+       <nav>
+        <a href="#home">Home</a>
+        <a href="#plans">Plans</a>
+        <a href="#shedule">Shedule</a>
+        <a href="#join">Join Now</a>
+      </nav>
+    </header>  
 
-      <input type="checkbox" id="menu-toggle" />
-      <label for="menu-toggle" class="hamburger">&#9776;</label>
-
-      <ul class="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Products</a></li>
-        <li><a href="#">Categories</a></li>
-        <li><a href="#">Deals</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-
-      <div class="actions">
-        <a href="#">Cart 🛒</a>
-        <a href="#">Login</a>
-      </div>
-    </nav>
-
-    <section>
-      <h1>Welcome to ShopEase!</h1>
-      <p>Your one-stop destination for all shopping needs.</p>
-    </section>
-    <div class="product-grid">
-      <!-- Product 1 -->
-      <div class="product-card">
-        <img src="WATCH WEBD.jpg" alt="Product 1" />
-        <h2>Product 1</h2>
-        <p class="description">High-quality item with great features.</p>
-        <p class="price">₹499</p>
-      </div>
-
-      <!-- Product 2 -->
-      <div class="product-card">
-        <img src="SHOES.jpg" alt="Product 2" />
-        <h2>Product 2</h2>
-        <p class="description">Durable and stylish for daily use.</p>
-        <p class="price">₹799</p>
-      </div>
-
-      <!-- Product 3 -->
-      <div class="product-card">
-        <img src="EARPHONE.webp" alt="Product 3" />
-        <h2>Product 3</h2>
-        <p class="description">Lightweight and comfortable.</p>
-        <p class="price">₹1,299</p>
-      </div>
-
-      <!-- Product 4 -->
-      <div class="product-card">
-        <img src="BAG WEBD.jpg" alt="Product 4" />
-        <h2>Product 4</h2>
-        <p class="description">Trendy design with premium quality.</p>
-        <p class="price">₹999</p>
-      </div>
+    <div class="hero" id="home">
+      <h1>Push beyond your <span>Limits</span></h1>
+      <p>Strength Training, Cardio, Yoga & Personal Coaching - All Under One Roof.</p>
+      <a href="join" class="btn">Start Your Free Trial</a>
     </div>
-    <br />
-    <br />
-    <br />
-    <br />
-    
 
-    <div class="footer-bottom">
-        <p> &copy;2026 shopeasy. Demo project built with HTML and CSS only.</p>
+    <section id="plans">
+      <h2 class="section-title">Membership Plans</h2>
+      <div class="plan-container">
+        <div class="card">
+          <h3>Basic</h3>
+          <p class="price">₹999<span>/month</span></p>
+          <ul>
+            <li>Full Gym Access</li>
+            <li>Locker Facility</li>
+            <li>Free Cardio Zone</li>
+            <li>No Personal Trainer</li>
+          </ul>
+          <a href="#join" class="btn">Cloose Plan</a>
         </div>
+
+        <div class="card popular">
+          <h3>Standard (Popular)</h3>
+          <p class="price">₹1,799<span>/month</span></p>
+          <ul>
+            <li>Full Gym Access</li>
+            <li>All Group Classes</li>
+            <li>Locker & Shower</li>
+            <li>Basic Diet Plan</li>
+          </ul>
+          <a href="#join" class="btn">Cloose Plan</a>
+        </div>
+
+        <div class="card popular">
+          <h3>Pro Athelete</h3>
+          <p class="price">₹2,999<span>/month</span></p>
+          <ul>
+            <li>Full Gym Access</li>
+            <li>Personal Trainer</li>
+            <li>Custom Diet & Workout</li>
+            <li>Steam & Recovery Zone</li>
+          </ul>
+          <a href="#join" class="btn">Cloose Plan</a>
+        </div>  
+      </div>
+    </section>
+
+
+    <section id="shedule">
+      <h2 class="section-title">weekly Class Schedule</h2>
+      <table>
+        <thead>
+
+          <tr>
+            <th>Day</th>
+            <th>Morning</th>
+            <th>Evening</th>
+            <th>Trainer</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Monday</td>
+            <td>Strength Training</td>
+            <td>HIIT Cardio</td>
+            <td>Rahul Verma</td>
+          </tr>
+
+           <tr>
+            <td>Tuesday</td>
+            <td>Power Yoga</td>
+            <td>Upper Body Workout</td>
+            <td>Neha Sharma</td>
+          </tr>
+
+           <tr>
+            <td>Wednesday</td>
+            <td>Zumba & Aerobics</td>
+            <td>Core & Abs</td>
+            <td>Aman Jaiswal</td>
+          </tr>
+
+          <tr>
+            <td>Thursday</td>
+            <td>CrossFit</td>
+            <td>Leg Day Special</td>
+            <td>Raj Patel</td>
+          </tr>
+
+          <tr>
+            <td>Friday</td>
+            <td>Full Body Cardio</td>
+            <td>Boxing fitness</td>
+            <td>Raj Patel</td>
+          </tr>
+
+          <tr>
+            <td>Saturday</td>
+            <td>Streatching & Mobility</td>
+            <td>Open Gym Session</td>
+            <td>Neha Sharma</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="join">
+      <h2 class="section-title">Join Titan Fittness Today</h2>
+      <div class="form-box">
+        <form action="#">
+
+
+          <div class="form-group">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+          </div>
+
+
+
+          <div class="form-group">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+          </div>
+
+
+          <div class="form-group">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+          </div>
+
+
+          <div class="form-group">
+
+            <label for="plan">Select Membership Plan</label>
+            <select id="plan">
+              <option value="basic">Basic - ₹999/month</option>
+              <option value="standard">Standard - ₹1,799/month</option>
+              <option value="pro">Athlete - ₹2,999/month</option>
+            </select>  
+          </div>
+
+
+          <button type="submit" class="btn" style="width: 100%;">Submit Registration</button>
+        </form>
+      </div>
+    </section>
+            <hr>
+    <footer>
+      <p>&copy; 2026 Titan Fitness | Designed using HTML and CSS </p>
+    </footer>
   </body>
 </html>
